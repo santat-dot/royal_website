@@ -9,12 +9,12 @@ export default function About() {
     story: {
       title: "Our Story",
       subtitle: "Crafting Fairytales Since 2015",
-      content: "Royal Celebrations was born out of a desire to create a sanctuary of luxury and memory-making. What began as a simple banquet structure has evolved into a premier hospitality venue, known for its royal grandeur and impeccable design. We handle each celebration not as an event, but as a treasured chapter in our clients' lives, ensuring that every detail is executed with absolute precision, sophistication, and care.",
+      content: "Virat MangalKaryalaya was born out of a desire to create a sanctuary of luxury and memory-making. What began as a simple banquet structure has evolved into a premier hospitality venue, known for its royal grandeur and impeccable design. We handle each celebration not as an event, but as a treasured chapter in our clients' lives, ensuring that every detail is executed with absolute precision, sophistication, and care.",
     },
     founder: {
       title: "Founder's Vision",
       subtitle: "A Note from Rajvardhan Patil",
-      content: "\"A wedding is not just a ceremony; it is a union of families and a legacy of love. We created Royal Celebrations with a singular focus: to elevate hospitality to an art form. Every chandelier, every floral arch, and every culinary recipe is curated to represent the highest order of quality, ensuring our hosts stand proud and their guests leave thoroughly enchanted.\"",
+      content: "\"A wedding is not just a ceremony; it is a union of families and a legacy of love. We created Virat MangalKaryalaya with a singular focus: to elevate hospitality to an art form. Every chandelier, every floral arch, and every culinary recipe is curated to represent the highest order of quality, ensuring our hosts stand proud and their guests leave thoroughly enchanted.\"",
     },
     mission: {
       title: "Mission & Vision",

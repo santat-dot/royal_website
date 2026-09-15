@@ -57,11 +57,11 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-2 font-serif text-xl md:text-2xl text-gold-gradient tracking-widest font-light">
-            <span className="text-gold text-2xl">⚜</span>
-            <div className="flex flex-col">
-              <span className="leading-tight uppercase font-medium">Royal</span>
-              <span className="text-[9px] tracking-[0.3em] text-luxury-ivory/60 font-sans uppercase -mt-0.5">Celebrations</span>
-            </div>
+            <img
+              src="/logo-virat-mangal-karyalaya.svg"
+              alt="Virat MangalKaryalaya logo"
+              className="h-14 w-14 md:h-16 md:w-16 object-contain rounded-full shadow-[0_0_18px_rgba(212,175,55,0.2)]"
+            />
           </a>
 
           {/* Desktop Nav Links */}
@@ -80,7 +80,7 @@ export default function Navbar() {
           {/* Action Buttons */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="tel:+919876543210"
+              href="tel:+918788871313"
               className="flex items-center gap-2 text-xs uppercase tracking-widest text-luxury-ivory/80 hover:text-gold transition-colors font-sans"
             >
               <FaPhoneAlt className="text-gold" />
@@ -132,7 +132,7 @@ export default function Navbar() {
                 ))}
                 <div className="flex flex-col gap-4 mt-4 pt-4 border-t border-white/10">
                   <a
-                    href="tel:+919876543210"
+                    href="tel:+918788871313"
                     className="flex items-center justify-center gap-2 text-xs uppercase tracking-widest text-luxury-ivory/80 hover:text-gold py-2 transition-colors font-sans"
                   >
                     <FaPhoneAlt className="text-gold" />

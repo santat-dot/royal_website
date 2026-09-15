@@ -27,11 +27,11 @@ export default function Footer() {
         {/* About column */}
         <div className="flex flex-col gap-4">
           <a href="#home" className="flex items-center gap-2 font-serif text-2xl text-gold-gradient tracking-widest font-light">
-            <span className="text-gold text-2xl">⚜</span>
-            <div className="flex flex-col">
-              <span className="leading-tight uppercase font-medium">Royal</span>
-              <span className="text-[9px] tracking-[0.3em] text-luxury-ivory/60 font-sans uppercase -mt-0.5">Celebrations</span>
-            </div>
+            <img
+              src="/logo-virat-mangal-karyalaya.svg"
+              alt="Virat MangalKaryalaya logo"
+              className="h-14 w-14 object-contain rounded-full shadow-[0_0_18px_rgba(212,175,55,0.2)]"
+            />
           </a>
           <p className="text-xs leading-relaxed text-luxury-ivory/60 mt-2 font-light">
             A premium luxury banquet venue and complete wedding planning destination. We design and deliver spectacular celebrations where dreams become royal reality.
@@ -39,7 +39,7 @@ export default function Footer() {
           <div className="flex items-center gap-4 mt-2">
             {[
               { icon: <FaFacebookF />, href: '#' },
-              { icon: <FaInstagram />, href: 'https://instagram.com/royalcelebrations' },
+              { icon: <FaInstagram />, href: 'https://www.instagram.com/virat_manga_karyalay/' },
               { icon: <FaYoutube />, href: '#' },
               { icon: <FaPinterestP />, href: '#' },
             ].map((soc, idx) => (
@@ -95,13 +95,13 @@ export default function Footer() {
             <li className="flex items-start gap-3">
               <FaMapMarkerAlt className="text-gold mt-0.5 flex-shrink-0" />
               <span className="text-luxury-ivory/60 leading-normal font-light">
-                Royal Celebrations Enclave, Senapati Bapat Road, Shivajinagar, Pune, Maharashtra 411016
+                Virat MangalKaryalaya Enclave, Senapati Bapat Road, Shivajinagar, Pune, Maharashtra 411016
               </span>
             </li>
             <li className="flex items-center gap-3">
               <FaPhoneAlt className="text-gold flex-shrink-0" />
-              <a href="tel:+919876543210" className="text-luxury-ivory/60 hover:text-gold font-light">
-                +91 98765 43210
+              <a href="tel:+918788871313" className="text-luxury-ivory/60 hover:text-gold font-light">
+                +91 8788871313
               </a>
             </li>
             <li className="flex items-center gap-3">
@@ -121,7 +121,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-7xl mx-auto border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-[10px] uppercase tracking-[0.2em] text-luxury-ivory/40">
-        <p>&copy; {new Date().getFullYear()} Royal Celebrations Mangalkaryalaya. All Rights Reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Virat MangalKaryalaya. All Rights Reserved.</p>
         <div className="flex gap-6">
           <a href="#" className="hover:text-gold transition-colors">Privacy Policy</a>
           <a href="#" className="hover:text-gold transition-colors">Terms of Service</a>

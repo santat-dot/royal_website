@@ -167,26 +167,11 @@ export default function EventCalendar() {
 
               {/* Action buttons */}
               <div className="mt-8">
-                {selectedDate ? (
-                  <a
-                    href={`#contact?date=2026-11-${String(selectedDate).padStart(2, '0')}`}
-                    className="w-full text-center py-4 bg-gold-gradient text-luxury-black text-xs font-semibold uppercase tracking-widest rounded-sm block shadow-lg hover:shadow-gold/10 transition-shadow duration-300"
-                  >
-                    Book This Date Visit
-                  </a>
-                ) : (
-                  <button
-                    disabled
-                    className="w-full text-center py-4 bg-white/5 text-luxury-ivory/30 text-xs font-semibold uppercase tracking-widest rounded-sm cursor-not-allowed border border-white/5"
-                  >
-                    Select Available Date
-                  </button>
-                )}
                 <a
                   href="#contact"
-                  className="w-full text-center py-3 text-gold text-[10px] uppercase tracking-widest font-semibold mt-4 block hover:text-gold-light transition-colors"
+                  className="w-full text-center py-4 bg-gold-gradient text-luxury-black text-xs font-semibold uppercase tracking-widest rounded-sm block shadow-lg hover:shadow-gold/10 transition-shadow duration-300"
                 >
-                  Or General Inquiry
+                  General Inquiry
                 </a>
               </div>
             </div>

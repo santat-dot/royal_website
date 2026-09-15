@@ -28,7 +28,7 @@ export default function FloatingActions() {
     {
       id: 'whatsapp',
       icon: <FaWhatsapp size={20} />,
-      href: 'https://wa.me/919876543210?text=Hi!%20I%20would%20like%20to%20inquire%20about%20booking%20the%20venue.',
+      href: 'https://wa.me/918788871313?text=Hi!%20I%20would%20like%20to%20inquire%20about%20booking%20the%20venue.',
       bg: 'bg-[#25D366]',
       text: 'WhatsApp Us',
       color: 'text-white',
@@ -36,7 +36,7 @@ export default function FloatingActions() {
     {
       id: 'call',
       icon: <FaPhoneAlt size={16} />,
-      href: 'tel:+919876543210',
+      href: 'tel:+918788871313',
       bg: 'bg-gold',
       text: 'Call Now',
       color: 'text-luxury-black',
@@ -44,7 +44,7 @@ export default function FloatingActions() {
     {
       id: 'instagram',
       icon: <FaInstagram size={20} />,
-      href: 'https://instagram.com/royalcelebrations',
+      href: 'https://www.instagram.com/virat_manga_karyalay/',
       bg: 'bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7]',
       text: 'Instagram',
       color: 'text-white',

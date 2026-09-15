@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaPhoneAlt, FaWhatsapp, FaEnvelope, FaMapMarkerAlt, FaCalendarAlt, FaEnvelopeOpenText, FaTimes } from 'react-icons/fa';
+import { FaPhoneAlt, FaWhatsapp, FaMapMarkerAlt, FaCalendarAlt, FaEnvelopeOpenText, FaTimes } from 'react-icons/fa';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -30,20 +30,50 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Simulate API request
-    setTimeout(() => {
-      setShowSuccess(true);
-      // Reset form
-      setFormData({
-        name: '',
-        email: '',
-        phone: '',
-        eventDate: '',
-        eventType: 'Wedding',
-        guests: '300',
-        message: ''
-      });
-    }, 500);
+
+    const bookingDetails = {
+      name: formData.name.trim(),
+      email: formData.email.trim(),
+      phone: formData.phone.trim(),
+      eventDate: formData.eventDate,
+      eventType: formData.eventType,
+      guests: formData.guests,
+      message: formData.message.trim() || 'No extra requirements mentioned.'
+    };
+
+    const whatsappMessage = [
+      'Hello Virat MangalKaryalaya,',
+      '',
+      'I would like to book a venue visit / inquiry.',
+      `Name: ${bookingDetails.name}`,
+      `Email: ${bookingDetails.email}`,
+      `Phone: ${bookingDetails.phone}`,
+      `Event Date: ${bookingDetails.eventDate}`,
+      `Event Type: ${bookingDetails.eventType}`,
+      `Estimated Guests: ${bookingDetails.guests}`,
+      `Requirements: ${bookingDetails.message}`,
+      '',
+      'Please contact me with available slots and venue details.'
+    ].join('\n');
+
+    const whatsappUrl = `https://wa.me/918788871313?text=${encodeURIComponent(whatsappMessage)}`;
+
+    try {
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    } catch (error) {
+      window.location.href = whatsappUrl;
+    }
+
+    setShowSuccess(true);
+    setFormData({
+      name: '',
+      email: '',
+      phone: '',
+      eventDate: '',
+      eventType: 'Wedding',
+      guests: '300',
+      message: ''
+    });
   };
 
   return (
@@ -78,26 +108,20 @@ export default function Contact() {
                   {
                     icon: <FaPhoneAlt />,
                     title: "Call Now",
-                    detail: "+91 98765 43210",
-                    href: "tel:+919876543210",
+                    detail: "+91 8788871313",
+                    href: "tel:+918788871313",
                   },
                   {
                     icon: <FaWhatsapp />,
                     title: "WhatsApp Chat",
                     detail: "Connect on WhatsApp",
-                    href: "https://wa.me/919876543210",
-                  },
-                  {
-                    icon: <FaEnvelope />,
-                    title: "Email Support",
-                    detail: "bookings@royalcelebrations.com",
-                    href: "mailto:bookings@royalcelebrations.com",
+                    href: "https://wa.me/918788871313",
                   },
                   {
                     icon: <FaMapMarkerAlt />,
                     title: "Venue Address",
-                    detail: "Senapati Bapat Road, Shivajinagar, Pune, MH 411016",
-                    href: "#",
+                    detail: "Gadge Baba chauk, Bhakti Marg, Visthapit Nagar, Pandharpur, Maharashtra 413304",
+                    href: "https://maps.google.com/?q=Gadge+Baba+chauk+Bhakti+Marg+Visthapit+Nagar+Pandharpur+Maharashtra+413304",
                   },
                 ].map((item, idx) => (
                   <a
@@ -125,7 +149,7 @@ export default function Contact() {
             <div className="h-[220px] rounded-sm overflow-hidden border border-white/10 mt-8 relative group shadow-lg">
               <iframe
                 title="Google Maps Location"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1m3!1d3782.9978604928373!2d73.82998631489283!3d18.528954787404494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf8c7d00f68d%3A0xe54e6005bd53b1b!2sSenapati%20Bapat%20Rd%2C%20Shivajinagar%2C%20Pune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1624467362371!5m2!1sen!2sin"
+                src="https://www.google.com/maps?q=Gadge%20Baba%20Chauk%2C%20Bhakti%20Marg%2C%20Visthapit%20Nagar%2C%20Pandharpur%2C%20Maharashtra%20413304&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, filter: 'grayscale(1) invert(0.9) contrast(1.2)' }}
@@ -302,7 +326,7 @@ export default function Contact() {
                 Inquiry Received
               </h3>
               <p className="text-xs text-luxury-ivory/80 leading-relaxed font-light mb-6">
-                Thank you for choosing Royal Celebrations. Your wedding visit request has been logged. Our Senior Event Coordinator will contact you within 24 hours to schedule the tour.
+                Thank you for choosing Virat MangalKaryalaya. Your wedding visit request has been logged. Our Senior Event Coordinator will contact you within 24 hours to schedule the tour.
               </p>
 
               <button
